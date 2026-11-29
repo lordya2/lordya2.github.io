@@ -106,7 +106,7 @@ capstone_projects:
     method: '고객 행동 기반 추천 알고리즘 구축'
     decision_relevance: '추천 및 개인화 의사결정 개선 가능성 탐색'
 selected_collaborators:
-  note: '아래 조직은 공개 가능한 범위에서 기존 연구, 프로젝트, 캡스톤, 또는 산학협력과 연결된 사례입니다. 추천사나 보증으로 제시하는 것은 아닙니다.'
+  note: '아래 조직은 공개 가능한 범위에서 기존 연구, 프로젝트, 캡스톤, 또는 산학협력과 연결된 사례입니다.'
   groups:
     - geography: '한국'
       organizations:
