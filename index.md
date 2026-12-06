@@ -181,7 +181,7 @@ extra_css: /assets/themes/twitter/css/home-refinement.css
       <p class="card-label">Teaching</p>
       <h3>Research training and analytics education</h3>
       <ul class="compact-list compact-list--stacked">
-        {% for item in site.data.teaching.homepage_cards %}<li>{{ item.title }}</li>{% endfor %}
+        {% for item in site.data.teaching.homepage_cards %}<li>{{ item.home_label | default: item.title }}</li>{% endfor %}
       </ul>
       <p><a href="{{ '/pages/teaching.html' | relative_url }}">View teaching history</a></p>
     </article>

@@ -260,7 +260,7 @@ extra_css: /assets/themes/twitter/css/home-refinement.css
       <p class="card-label">교육</p>
       <h3>연구 방법과 운영분석 교육</h3>
       <ul class="compact-list compact-list--stacked">
-        {% for item in site.data.teaching.homepage_cards %}<li>{{ item.title_ko }}</li>{% endfor %}
+        {% for item in site.data.teaching.homepage_cards %}<li>{{ item.home_label_ko | default: item.title_ko }}</li>{% endfor %}
       </ul>
       <p><a href="{{ '/pages/teaching.html' | relative_url }}">교육 이력 보기 <span class="ko-link-note">(영문)</span></a></p>
     </article>

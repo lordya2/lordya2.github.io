@@ -11,7 +11,7 @@ description: Complete institution, course, audience, language, and semester hist
   <h1 id="teaching-title">Teaching portfolio</h1>
   <div class="card-grid card-grid--four">{% for card in teaching.homepage_cards %}<article class="card"><h2>{{ card.title }}</h2><p>{{ card.summary }}</p></article>{% endfor %}</div>
 
-  <h2>Teaching Awards</h2><ul>{% for award in teaching.teaching_awards %}<li>{{ award }}</li>{% endfor %}</ul>
+  <h2 id="teaching-awards">Teaching Awards</h2><ul>{% for award in teaching.teaching_awards %}<li>{{ award }}</li>{% endfor %}</ul>
 
   <h2>Course History</h2>
   {% for institution in teaching.institutions %}
