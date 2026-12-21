@@ -7,7 +7,7 @@ permalink: /ko/
 lang: ko
 alternate_url: /
 body_class: ko-hub home-refined
-extra_js: /assets/research-videos/player.js
+research_videos: true
 extra_css: /assets/themes/twitter/css/home-refinement.css
 ---
 {% assign profile = site.data.profile %}

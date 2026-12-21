@@ -6,7 +6,7 @@ keywords: Hyun Seok, Huck, Lee, Operations Management, Supply Chain, Healthcare,
 lang: en
 alternate_url: /ko/
 body_class: home-refined
-extra_js: /assets/research-videos/player.js
+research_videos: true
 extra_css: /assets/themes/twitter/css/home-refinement.css
 ---
 {% assign profile = site.data.profile %}
