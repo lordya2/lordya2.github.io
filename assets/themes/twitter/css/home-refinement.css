@@ -1,3 +1,5 @@
+@import url("/assets/research-videos/player.css");
+
 /* Home-only refinements: retain the site palette and make each section easier to scan. */
 .home-refined .section { padding-top: 3rem; padding-bottom: 3rem; }
 .home-refined .section--compact { padding-top: 2.25rem; padding-bottom: 2.25rem; }

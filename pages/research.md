@@ -18,6 +18,7 @@ description: Research themes, methods, publications, working papers, and selecte
   <h1 id="research-title">Research portfolio</h1>
   <nav class="page-jump-nav" aria-label="Research sections">
     <a href="#publications">Publications</a>
+    <a href="{{ '/' | relative_url }}#videos">Research in 60 Seconds</a>
     <a href="#working-papers">Working Papers</a>
     <a href="#work-in-progress">Work in Progress</a>
   </nav>
@@ -34,8 +35,10 @@ description: Research themes, methods, publications, working papers, and selecte
       <li id="publication-{{ paper.id }}" class="publication-item">
         <p class="publication-citation">{{ paper.citation | replace: "Management Science", "<strong>Management Science</strong>" | replace: "Manufacturing & Service Operations Management", "<strong>Manufacturing &amp; Service Operations Management</strong>" | replace: "Journal of Operations Management", "<strong>Journal of Operations Management</strong>" | replace: "Production and Operations Management", "<strong>Production and Operations Management</strong>" }}</p>
         {% if paper.note %}<p class="muted">{{ paper.note }}</p>{% endif %}
-        {% if paper.links or paper.explainer_url %}
+        {% assign film = site.data.research_videos | where: "id", paper.id | first %}
+        {% if paper.links or paper.explainer_url or film %}
           <p class="link-row publication-links">
+            {% if film %}<a href="{{ '/' | relative_url }}?video={{ paper.id }}#videos" aria-label="Watch {{ paper.short_title | escape }}{% unless film.voice %} (captions only){% endunless %}">Watch video{% unless film.voice %} (captions only){% endunless %}</a>{% endif %}
             {% if paper.explainer_url %}<a href="{{ paper.explainer_url | relative_url }}" lang="ko" data-analytics-event="drug_shortage_explainer_click">Korean research insight</a>{% endif %}
             {% for link in paper.links %}<a href="{{ link.url }}" data-analytics-event="publication_click">{{ link.label }}</a>{% endfor %}
           </p>

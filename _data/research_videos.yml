@@ -1,0 +1,365 @@
+- id: drug-shortage-recovery
+  url: https://doi.org/10.1287/mnsc.2024.08337
+  year: 2026
+  abbr: Management Science
+  topic:
+  - Drug shortages
+  - 공급망 회복
+  question:
+  - Can one factory learn from another?
+  - 한 공장의 복구 경험이 다른 공장에도 도움이 될까?
+  summary:
+  - Plants that had resolved more shortages recovered faster, especially when the problem arose inside the plant. We found little evidence
+    that this experience transferred between plants in the same company.
+  - 의약품 부족을 해결한 경험이 많은 공장일수록 공급을 더 빨리 정상화했습니다. 특히 공장 내부에서 문제가 생겼을 때 효과가 뚜렷했습니다. 같은 회사의 다른 공장으로 경험이 전해진다는 근거는 부족했습니다.
+  duration: 56
+  voice: true
+  cover: /assets/research-videos/drug-shortage-recovery.png
+  subs:
+  - - 0
+    - Imagine two factories owned by the same drug company.
+    - 한 제약회사가 공장 두 곳을 운영합니다.
+  - - 3.5417
+    - One has just resolved a shortage.
+    - 한 공장이 의약품 공급을 막 정상화했습니다.
+  - - 6.2083
+    - If the other factory runs into trouble tomorrow,
+    - 내일 다른 공장에 문제가 생기면
+  - - 8.9583
+    - will it benefit from what the first one learned?
+    - 첫 공장의 경험이 도움이 될까요?
+  - - 11.8333
+    - We traced 4,741 U.S. drug shortages
+    - 미국에서 발생한 의약품 부족 4,741건을
+  - - 15.7083
+    - to 136 plants
+    - 생산공장 136곳과 연결해
+  - - 17.5
+    - and looked at how quickly each plant recovered.
+    - 공장별 복구 시간을 살펴봤습니다.
+  - - 20.8333
+    - A one-standard-deviation increase in a plant’s own experience
+    - 한 공장에 쌓인 복구 경험이 1표준편차 늘면
+  - - 24.2917
+    - translated to an estimated 17.5 fewer days of shortage,
+    - 공급 부족 기간이 평균 17.5일
+  - - 28.375
+    - on average.
+    - 줄어든다고 추정했습니다.
+  - - 29.875
+    - The gains were clear when the problem started inside the plant,
+    - 공장 내부에서 문제가 생겼을 때 효과가 뚜렷했습니다.
+  - - 33.4167
+    - as with a manufacturing delay.
+    - 생산 지연이 한 예입니다.
+  - - 35.875
+    - For disruptions that started elsewhere,
+    - 공장 밖에서 시작된 차질에서는
+  - - 38.2083
+    - we found no clear evidence of the same benefit.
+    - 같은 효과를 뒷받침할 근거가 뚜렷하지 않았습니다.
+  - - 41.5417
+    - Even within one company,
+    - 같은 회사 안에서도
+  - - 43.5417
+    - we saw little evidence that experience traveled
+    - 경험이 다른 공장으로 전해진다는
+  - - 45.9583
+    - from one plant to another.
+    - 근거는 부족했습니다.
+  - - 48.3333
+    - I’d ask the team at the second plant,
+    - 두 번째 공장의 직원들에게 묻고 싶습니다.
+  - - 50.1667
+    - “If this happened here tomorrow,
+    - “내일 우리 공장에 같은 일이 생기면
+  - - 52.7917
+    - what would you do first?”
+    - 무엇부터 하시겠습니까?”
+  video: /assets/research-videos/drug-shortage-recovery.mp4
+- id: fitting-room-traffic
+  url: https://doi.org/10.1287/msom.2020.0884
+  year: 2021
+  abbr: M&SOM
+  topic:
+  - Fitting rooms
+  - 피팅룸 운영
+  question:
+  - In stock. So where’s the shirt?
+  - 재고가 있는데 왜 살 수 없을까?
+  summary:
+  - A shirt left in the fitting room is in stock, but the next shopper can’t find it. In two field experiments, assigning a dedicated
+    associate to return clothes to the rack raised sales by 22.4% to 22.7%.
+  - 피팅룸에 남은 옷은 재고로 잡혀도 다음 손님이 찾을 수 없습니다. 두 유통기업의 현장실험에서 전담 직원이 옷을 매대로 돌려놓게 하자 매출이 22.4~22.7% 늘었습니다.
+  duration: 51
+  voice: true
+  cover: /assets/research-videos/fitting-room-traffic.png
+  subs:
+  - - 0
+    - The store has one blue shirt left in your size.
+    - 원하는 사이즈의 파란 셔츠가 한 벌 남았습니다.
+  - - 3.4167
+    - So why can’t you buy it?
+    - 그런데 왜 살 수 없을까요?
+  - - 5.4167
+    - Another shopper tried it on and left it in the fitting room.
+    - 앞 손님이 입어 보고 피팅룸에 두고 갔습니다.
+  - - 8.5417
+    - There’s no medium on the rack.
+    - 매대에는 M 사이즈가 없죠.
+  - - 10.7083
+    - The system counts the shirt.
+    - 전산에는 재고가 있습니다.
+  - - 12.4583
+    - The next shopper can’t find it.
+    - 그런데 다음 손님은 옷을 찾지 못하죠.
+  - - 14.25
+    - That’s a phantom stockout.
+    - 이런 상황을 ‘가성 품절’이라고 합니다.
+  - - 16.5
+    - We found that sales rose with fitting room traffic,
+    - 피팅룸 이용객이 늘면서 매출도 오르다가
+  - - 19.6667
+    - then fell as the rooms got busier.
+    - 피팅룸이 더 붐비자 오히려 떨어졌습니다.
+  - - 22.5417
+    - At two retailers, we tested a simple change.
+    - 두 유통기업에서 간단한 실험을 했습니다.
+  - - 25.9167
+    - A dedicated associate returned clothes to the floor promptly.
+    - 전담 직원이 옷을 곧바로 매대에 돌려놓도록 했죠.
+  - - 30.125
+    - Phantom stockouts fell.
+    - 가성 품절이 줄었습니다.
+  - - 32.25
+    - In those field experiments, sales increased by 22.4 to 22.7 percent.
+    - 두 현장실험에서 매출이 22.4~22.7% 늘었습니다.
+  - - 38.875
+    - Both retailers adopted the practice.
+    - 두 기업 모두 이 방식을 도입했습니다.
+  - - 41.5
+    - What would you measure in your own stores?
+    - 여러분의 매장이라면 무엇부터 측정하시겠어요?
+  - - 44.0
+    - I’d start with a stopwatch.
+    - 저는 먼저 시간을 재보겠습니다.
+  - - 46.2083
+    - How long does it take that shirt to get back on the rack?
+    - 그 셔츠가 다시 매대에 걸리기까지 얼마나 걸릴까요?
+  video: /assets/research-videos/fitting-room-traffic.mp4
+- id: group-incentives
+  url: https://doi.org/10.1111/poms.13740
+  year: 2022
+  abbr: POM
+  topic:
+  - Store incentives
+  - 점장 성과급
+  question:
+  - Whose results should set a manager’s bonus?
+  - 점장 성과급에 회사 전체 실적을 넣으면 어떨까?
+  summary:
+  - When one retail chain tied part of each manager’s bonus to company performance, store performance fell on average. The decline was
+    smaller near other stores in the chain and larger at previously strong stores.
+  - 미국의 한 유통 체인이 점장 성과급에 회사 전체 실적을 반영하자 매장 성과가 평균적으로 하락했습니다. 인근에 같은 체인의 매장이 많을수록 하락 폭은 작았고, 과거 실적이 좋을수록 컸습니다.
+  duration: 53
+  voice: true
+  cover: /assets/research-videos/group-incentives.png
+  subs:
+  - - 0
+    - You run a store.
+    - 여러분은 점장입니다.
+  - - 2.0
+    - Until yesterday, your bonus depended entirely
+    - 어제까지는 성과급이 전적으로
+  - - 4.75
+    - on how well your store did.
+    - 우리 매장의 실적에 달려 있었습니다.
+  - - 6.875
+    - Now part of it depends on how the whole company does.
+    - 이제는 회사 전체 실적도 일부 반영합니다.
+  - - 9.75
+    - Would your store perform better?
+    - 우리 매장 실적이 좋아질까요?
+  - - 12.0417
+    - We studied 75 stores at a U.S. retail chain
+    - 저희는 미국 유통 체인의 매장 75곳을 연구했습니다.
+  - - 15.2917
+    - that made exactly this change.
+    - 실제로 성과급 제도를 이렇게 바꾼 곳입니다.
+  - - 16.9167
+    - We compared their performance before and after the change
+    - 제도 변경 전후의 실적 변화를
+  - - 21.2083
+    - with similar stores at another chain.
+    - 다른 체인의 비슷한 매장과 비교했습니다.
+  - - 24.1667
+    - On average, store performance got worse.
+    - 평균적으로 매장 실적은 나빠졌습니다.
+  - - 27.4167
+    - But two details helped us understand
+    - 특히 두 가지 조건에 따라
+  - - 29.4583
+    - where the decline was greatest.
+    - 실적 하락 폭이 달랐습니다.
+  - - 30.875
+    - First, look at the map.
+    - 먼저 지도를 보세요.
+  - - 34.0417
+    - Where the chain had more stores nearby,
+    - 근처에 같은 체인의 매장이 많을수록
+  - - 36.0417
+    - the decline was smaller.
+    - 하락 폭이 작았습니다.
+  - - 38.2083
+    - Then look at the track record.
+    - 이번에는 과거 실적을 보세요.
+  - - 40.5833
+    - Stores that had performed better in the past
+    - 기존 실적이 좋았던 매장일수록
+  - - 42.5417
+    - saw larger declines.
+    - 하락 폭이 더 컸습니다.
+  - - 44.9167
+    - Before rolling out a new bonus plan,
+    - 새 성과급 제도를 도입하기 전에
+  - - 46.9167
+    - I’d test it separately in stores
+    - 매장을 나눠 시험해 보겠습니다.
+  - - 48.875
+    - with different neighbors and histories.
+    - 인근 매장 수와 과거 실적을 기준으로요.
+  video: /assets/research-videos/group-incentives.mp4
+- id: product-variety
+  url: https://doi.org/10.1002/joom.1158
+  year: 2022
+  abbr: JOM
+  topic:
+  - Grocery shelves
+  - 상품 구색
+  question:
+  - One open slot. Which brand gets it?
+  - 진열대 마지막 한 칸에 어느 브랜드를 놓을까?
+  summary:
+  - Offering more varieties of one brand tended to lift sales of its existing items and reduce sales of competing brands’ items. The
+    cheese aisle illustrates why it pays to look at individual products and their margins.
+  - 한 브랜드의 상품 종류가 늘면 같은 브랜드의 기존 상품 매출은 오르고 경쟁 브랜드의 상품 매출은 내려가는 경향이 있었습니다. 치즈 진열대 사례로 개별 매출과 마진을 함께 봐야 하는 이유를 설명합니다.
+  duration: 59
+  voice: false
+  cover: /assets/research-videos/product-variety.png
+  subs:
+  - - 0
+    - Your grocery store has room for one more cheese.
+    - 치즈 진열대에 한 칸이 남았습니다.
+  - - 3.7083
+    - Should you give that space to brand A or brand B?
+    - A와 B 중 어느 브랜드를 늘리시겠어요?
+  - - 7.5
+    - Either way, you add one item.
+    - 어느 쪽이든 품목은 하나 늘어납니다.
+  - - 10.25
+    - What happens to the cheeses already on the shelf?
+    - 이미 진열된 치즈의 매출은 어떻게 될까요?
+  - - 14.5
+    - My coauthors and I studied sales of individual products
+    - 저희는 미국의 한 식료품 체인에서
+  - - 18.9167
+    - at a U.S. grocery chain.
+    - 개별 상품의 매출을 분석했습니다.
+  - - 21.75
+    - When a brand offered more variety,
+    - 한 브랜드의 상품 종류가 늘면
+  - - 24.7083
+    - sales of its existing products tended to rise.
+    - 같은 브랜드의 기존 상품 매출이 오르는 경향이 있었습니다.
+  - - 28.75
+    - Sales of competing brands’ products tended to fall.
+    - 경쟁 브랜드의 상품 매출은 내려가는 경향이 있었습니다.
+  - - 32.7917
+    - Both changes can hide inside a single sales total.
+    - 총매출만 보면 두 변화가 가려질 수 있습니다.
+  - - 36.75
+    - The size of the effect varied across categories.
+    - 효과의 크기는 상품군마다 달랐습니다.
+  - - 39.9583
+    - High-margin products showed the strongest positive response.
+    - 마진이 높은 상품에서 매출 증가 효과가 가장 컸습니다.
+  - - 44.0
+    - So, back to the cheese aisle.
+    - 치즈 진열대로 돌아가 보죠.
+  - - 46.75
+    - I’d check which items gain sales and which ones lose them.
+    - 어떤 상품의 매출이 늘고 줄지 살펴보겠습니다.
+  - - 51.0
+    - Then I’d compare their margins.
+    - 그다음 각 상품의 마진을 비교하겠습니다.
+  - - 54.125
+    - That’s how I’d decide what deserves the last spot on the shelf.
+    - 이렇게 마지막 한 칸에 놓을 상품을 정하겠습니다.
+  video: /assets/research-videos/product-variety.mp4
+- id: drug-shortage-transparency
+  url: https://doi.org/10.1287/mnsc.2020.3857
+  year: 2021
+  abbr: Management Science
+  topic:
+  - Early warnings
+  - 공급 차질 보고
+  question:
+  - When does an early warning help?
+  - 의약품 생산 차질을 미리 알리면 언제 가장 효과적일까?
+  summary:
+  - Mandatory reporting helped ease drug shortages most when two suppliers competed. This tells us where reporting helped most, while
+    the ideal number of suppliers remains an open question.
+  - 의약품 공급 차질을 의무적으로 보고하게 한 정책은 두 공급사가 경쟁하는 시장에서 효과가 가장 컸습니다. 시장에 공급사가 몇 곳 있어야 가장 좋은지는 별도의 연구 질문입니다.
+  duration: 60
+  voice: false
+  cover: /assets/research-videos/drug-shortage-transparency.png
+  subs:
+  - - 0
+    - A drug manufacturer spots a production problem.
+    - 제약회사가 생산 차질을 발견했습니다.
+  - - 3.125
+    - Could an early warning shorten the time a medicine is in short supply?
+    - 미리 알리면 의약품 부족 기간이 짧아질까요?
+  - - 7.75
+    - We studied what happened when the United States and Canada
+    - 미국과 캐나다의 경우를 살펴봤습니다.
+  - - 11.875
+    - required manufacturers to report supply interruptions.
+    - 제약회사의 공급 차질 보고가 의무화된 뒤였죠.
+  - - 15.75
+    - We measured how long each shortage lasted
+    - 개별 공급 부족 사태가 얼마나 지속됐는지,
+  - - 19.2083
+    - and how many days each drug was in short supply per year.
+    - 약마다 연간 며칠씩 공급이 부족했는지 측정했습니다.
+  - - 24.0
+    - Reporting helped ease shortages.
+    - 의무보고는 공급 부족을 완화했습니다.
+  - - 26.75
+    - So we asked where the policy made the biggest difference.
+    - 그렇다면 어떤 시장에서 효과가 가장 컸을까요?
+  - - 31.0
+    - With a single supplier, the effect was relatively small.
+    - 공급사가 한 곳일 때는 효과가 상대적으로 작았고,
+  - - 35.3333
+    - With two competing suppliers, it was strongest.
+    - 두 곳이 경쟁할 때 가장 컸습니다.
+  - - 39.0
+    - As competition increased beyond that point,
+    - 그보다 경쟁이 더 치열해지자
+  - - 42.3333
+    - the benefit of mandatory reporting got smaller.
+    - 의무보고의 효과가 다시 작아졌습니다.
+  - - 46.0
+    - Does that make two suppliers ideal?
+    - 그렇다면 공급사가 두 곳일 때가 이상적일까요?
+  - - 49.1667
+    - Our study can’t answer that question.
+    - 이 연구로는 그 질문에 답할 수 없습니다.
+  - - 52.5
+    - I’d ask policymakers,
+    - 정책을 설계하는 분들께 묻고 싶습니다.
+  - - 55.4167
+    - “Once a warning goes out, who can actually respond?”
+    - “경보가 울리면 실제로 누가 대응할 수 있을까요?”
+  video: /assets/research-videos/drug-shortage-transparency.mp4

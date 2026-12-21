@@ -1,0 +1,54 @@
+{% assign films = site.data.research_videos %}
+<div id="videos" lang="{{ page.lang }}">
+  <div class="bar">
+    <div>
+      {% if page.lang == 'ko' %}
+      <p class="eyebrow" id="rv-featured">주요 연구</p>
+      <h2 id="ko-research-impact-title"><span>60초</span>로 보는 연구</h2>
+      {% else %}
+      <p class="eyebrow" id="rv-featured">Selected research</p>
+      <h2 id="featured-research-title">Research in <span>60 Seconds</span></h2>
+      {% endif %}
+    </div>
+    <div class="rv-tools">
+      <p class="subtle" id="rv-description">{% if page.lang == 'ko' %}논문 5편 · 영어 및 한국어 자막{% else %}Five papers · English and Korean captions{% endif %}</p>
+      <button type="button" class="rv-language" id="rv-lang" hidden></button>
+    </div>
+  </div>
+  <div id="rv-fallback">
+    <ul>
+      {% for film in films %}
+      <li><a href="{{ film.video | relative_url }}">{% if page.lang == 'ko' %}{{ film.question[1] | escape }}{% unless film.voice %} (무음 자막){% endunless %}{% else %}{{ film.question[0] | escape }}{% unless film.voice %} (captions only){% endunless %}{% endif %}</a></li>
+      {% endfor %}
+    </ul>
+  </div>
+  <div class="stage" id="rv-stage" hidden>
+    <div id="rv-mainvideo">
+      <figure class="frame">
+        <video id="rv-screen" controls playsinline preload="none" aria-describedby="rv-abstract" hidden></video>
+        <button type="button" id="rv-poster" class="poster">
+          <img alt="" class="illustration" id="rv-mainimage">
+          <span class="info">
+            <span class="kicker" id="rv-category"></span>
+            <span id="rv-question" class="q"></span>
+            <span class="pl" id="rv-play"></span>
+          </span>
+        </button>
+      </figure>
+      <p id="rv-error" class="rv-error" role="status" hidden><a id="rv-direct"></a></p>
+      <div class="cap">
+        <span class="meta" id="rv-journal" lang="en"></span>
+        <span id="rv-sound" class="tag"></span>
+      </div>
+      <p id="rv-abstract" class="summary" aria-live="polite"></p>
+      <div class="actions">
+        <a class="pill primary" id="rv-doi" rel="noopener noreferrer" target="_blank"></a>
+        <button type="button" class="pill" aria-controls="rv-trans" aria-expanded="false" id="rv-toggle"></button>
+        <a class="pill" id="rv-citation"></a>
+      </div>
+    </div>
+    <nav class="list" id="rv-playlist" aria-label="{% if page.lang == 'ko' %}연구 영상 목록{% else %}Research video playlist{% endif %}"></nav>
+  </div>
+  <div id="rv-trans" hidden><h3 id="rv-tt"></h3><div id="rv-lines"></div></div>
+  <script type="application/json" id="rv-catalog">{{ films | jsonify }}</script>
+</div>

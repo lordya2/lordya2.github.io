@@ -6,6 +6,7 @@ keywords: Hyun Seok, Huck, Lee, Operations Management, Supply Chain, Healthcare,
 lang: en
 alternate_url: /ko/
 body_class: home-refined
+extra_js: /assets/research-videos/player.js
 extra_css: /assets/themes/twitter/css/home-refinement.css
 ---
 {% assign profile = site.data.profile %}
@@ -21,6 +22,7 @@ extra_css: /assets/themes/twitter/css/home-refinement.css
     <p class="hero__positioning"><strong class="hero__tagline">{{ profile.positioning_lead }}</strong> {{ profile.positioning }}</p>
     <nav class="button-row" aria-label="Primary paths">
       <a class="button" href="{{ '/pages/research.html' | relative_url }}">Explore research</a>
+      <a class="button button--secondary" href="#videos">Watch my research</a>
       <a class="button button--secondary" href="{{ '/pages/people.html' | relative_url }}" data-analytics-event="people_page_click">Meet the research group</a>
       <a class="button button--secondary" href="#work-with-organizations" data-analytics-event="organization_pathways_click">Work with organizations</a>
     </nav>
@@ -57,8 +59,9 @@ extra_css: /assets/themes/twitter/css/home-refinement.css
 </section>
 
 <section class="section section--tinted" id="featured-research" aria-labelledby="featured-research-title">
-  <p class="eyebrow">Featured Research</p>
-  <h2 id="featured-research-title">Selected research</h2>
+  {% include research-videos.html %}
+  <details class="research-video-notes">
+    <summary>Selected research findings</summary>
   {% assign featured_papers = site.data.publications | where: "featured", true | sort: "featured_order" %}
   <div class="card-grid card-grid--three research-highlight-grid">
     {% for paper in featured_papers limit:3 %}
@@ -72,6 +75,7 @@ extra_css: /assets/themes/twitter/css/home-refinement.css
       </article>
     {% endfor %}
   </div>
+  </details>
   <p><a class="button button--ghost" href="{{ '/pages/research.html' | relative_url }}">View the full research portfolio</a></p>
 </section>
 

@@ -7,6 +7,7 @@ permalink: /ko/
 lang: ko
 alternate_url: /
 body_class: ko-hub home-refined
+extra_js: /assets/research-videos/player.js
 extra_css: /assets/themes/twitter/css/home-refinement.css
 ---
 {% assign profile = site.data.profile %}
@@ -24,6 +25,7 @@ extra_css: /assets/themes/twitter/css/home-refinement.css
     <p class="ko-hero__appointment">{{ profile.display_title_ko }}</p>
     <nav class="button-row" aria-label="한국어 허브 주요 경로">
       <a class="button" href="#research">연구 보기</a>
+      <a class="button button--secondary" href="#videos">60초 연구 영상</a>
       <a class="button button--secondary" href="#students">연구 그룹·학생</a>
       <a class="button button--secondary" href="#industry">기업 강연·자문</a>
     </nav>
@@ -77,8 +79,9 @@ extra_css: /assets/themes/twitter/css/home-refinement.css
   </div>
 </section>
 <section class="section section--tinted" id="research-impact" aria-labelledby="ko-research-impact-title">
-  <p class="eyebrow">대표 연구와 임팩트</p>
-  <h2 id="ko-research-impact-title">연구 질문, 주요 결과와 실무적 의미</h2>
+  {% include research-videos.html %}
+  <details class="research-video-notes">
+    <summary>연구 질문, 주요 결과와 실무적 의미</summary>
   {% assign featured_papers = site.data.publications | where: "featured", true | sort: "featured_order" %}
   <div class="ko-paper-grid">
     {% for paper in featured_papers limit:3 %}
@@ -102,6 +105,7 @@ extra_css: /assets/themes/twitter/css/home-refinement.css
       </article>
     {% endfor %}
   </div>
+  </details>
   <p class="section-actions"><a class="button button--ghost" href="{{ '/pages/research.html' | relative_url }}">전체 연구 포트폴리오 <span class="ko-button-note">(영문)</span></a></p>
 </section>
 
