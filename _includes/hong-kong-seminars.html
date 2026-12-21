@@ -1,0 +1,43 @@
+<article class="conference-update hk">
+  <section class="section" aria-labelledby="hk-title">
+    <div class="hk-route">
+      {% if page.lang == 'ko' %}
+      <a href="{{ '/ko/#updates' | relative_url }}">← 최근 소식</a>
+      <a href="{{ page.alternate_url | relative_url }}" lang="en" hreflang="en">English ↗</a>
+      {% else %}
+      <a href="{{ '/#news' | relative_url }}">← Recent News</a>
+      <a href="{{ page.alternate_url | relative_url }}" lang="ko" hreflang="ko">한국어 ↗</a>
+      {% endif %}
+    </div>
+    <p class="eyebrow">{{ page.event_label }} · <time datetime="2026-12-17">{{ page.start_label }}</time>–<time datetime="2026-12-18">{{ page.end_label }}</time></p>
+    <h1 id="hk-title">{{ page.title | escape }}</h1>
+    <p class="hk-intro">{{ page.intro | escape }}</p>
+
+    <div class="hk-photos">
+      {% for photo in page.photos %}
+      <figure>
+        <a href="{{ photo.src | relative_url }}" aria-label="{{ page.enlarge_label }} · {{ photo.alt | escape }}">
+          <img src="{{ photo.src | relative_url }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}">
+        </a>
+        <figcaption>{{ photo.caption | escape }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+
+    <div class="hk-body">
+      {{ seminar_body }}
+    </div>
+    <nav class="hk-links" aria-label="{{ page.links_label }}">
+      <span class="eyebrow">{{ page.links_label }}</span>
+      <a href="https://www.hkubs.hku.hk/event/heterogeneous-patient-response-to-uniform-increase-in-emergency-department-attendance-fee-a-territory-wide-study/">{{ page.hku_link }} ↗</a>
+      <a href="https://www.polyu.edu.hk/lms/news-and-events/research-seminars/">{{ page.polyu_link }} ↗</a>
+    </nav>
+  </section>
+  <dialog class="hk-dialog" aria-labelledby="hk-caption">
+    <div class="hk-dialog-media"></div>
+    <div class="hk-dialog-controls">
+      <span id="hk-caption"></span>
+      <button type="button" aria-label="{{ page.close_label }}">×</button>
+    </div>
+  </dialog>
+</article>
