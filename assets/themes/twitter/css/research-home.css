@@ -1,0 +1,84 @@
+@import url("./home-refinement.css");
+
+/* English landing page. Keep the research player close to the introduction. */
+.research-home .hero {
+  grid-template-columns: minmax(0, 1fr) clamp(204px, 17vw, 226px);
+  gap: clamp(2rem, 5vw, 4.6rem);
+  padding-block: 1.62rem;
+}
+.research-home .hero .eyebrow { margin-bottom: .48rem; }
+.research-home .hero h1 { margin: 0 0 .62rem; font-size: clamp(2.1rem, 3.9vw, 3.15rem); }
+.research-home .hero h1 > span[lang="ko"] { display: inline-block; margin: 0 0 0 .18em; font-size: .46em; vertical-align: .1em; }
+.research-home .hero__title { margin: 0 0 .18rem; }
+.research-home .hero__roles { margin: 0; }
+.research-home .hero__positioning { margin: 1rem 0 1.18rem; max-width: 46em; line-height: 1.52; color: var(--text); }
+.research-home .hero__portrait img { display: block; }
+.research-paths, .research-paths__links { display: flex; align-items: center; flex-wrap: wrap; }
+.research-paths { gap: .75rem; font-size: 1rem; }
+.research-paths .button { gap: .55rem; line-height: 1.25; padding: .78rem 1.15rem; }
+.research-paths__links { gap: 1.1rem; padding-left: .65rem; font-size: .95rem; font-weight: 750; }
+.research-home #featured-research { padding-top: 1.85rem; }
+.research-home #videos .bar { margin-bottom: 1.2rem; }
+.research-home #videos h2 { font-size: clamp(1.9rem, 3.1vw, 2.5rem); }
+.research-home #videos .paper-venue {
+  display: block;
+  margin-bottom: .26rem;
+  color: var(--mint);
+  font-size: .76rem;
+  font-weight: 700;
+  line-height: 1.18;
+}
+.home-materials { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 2.25rem; align-items: start; }
+.research-home .home-materials .book-feature { border: 0; padding: 0; align-items: start; gap: 1.45rem; }
+.research-home .home-materials .book-feature h2 { font-size: clamp(1.3rem, 2vw, 1.7rem); }
+.home-teaching { padding-left: 2rem; border-left: 1px solid var(--border); }
+.home-teaching h3 { font-size: 1.45rem; margin: 0 0 .5rem; }
+.home-teaching p { margin: .6rem 0; }
+.home-teaching .eyebrow { margin-top: 0; }
+.home-teaching a { font-weight: 750; }
+.home-teaching li + li { margin-top: .65rem; }
+@media (max-width: 970px) {
+  .home-materials { grid-template-columns: 1fr; }
+  .home-teaching { border: 0; padding-left: 0; }
+}
+@media (max-width: 820px) {
+  .js .research-home .site-header__inner { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .5rem; padding-block: .72rem; }
+  .js .research-home .site-nav { display: contents; }
+  .js .research-home .site-nav ul { grid-column: 1 / -1; }
+  .research-home .hero { grid-template-columns: minmax(0, 1fr) clamp(86px, 21vw, 148px); gap: .28rem 1rem; padding-block: 1.5rem; }
+  .research-home .hero__content { display: contents; }
+  .research-home .hero .eyebrow, .research-home .hero h1, .research-home .hero__title { grid-column: 1; margin: 0; }
+  .research-home .hero .eyebrow { align-self: end; font-size: .7rem; letter-spacing: .07em; line-height: 1.45; }
+  .research-home .hero h1 { font-size: clamp(1.65rem, 5.8vw, 2.28rem); }
+  .research-home .hero__title { align-self: start; font-size: 1rem; }
+  .research-home .hero__portrait { grid-column: 2; grid-row: 1 / 4; }
+  .research-home .hero__portrait img { border-radius: .9rem; }
+  .research-home .hero__roles, .research-home .hero__positioning, .research-paths { grid-column: 1 / -1; }
+  .research-home .hero__roles { font-size: .86rem; margin-top: .4rem; line-height: 1.4; }
+  .research-home .hero__positioning { font-size: 1rem; margin: .6rem 0 .8rem; line-height: 1.48; }
+  .research-home #featured-research { padding-top: 1.35rem; }
+}
+@media (max-width: 620px) {
+  .research-home .hero { column-gap: .7rem; }
+  .research-home .hero .hero__name-end { white-space: nowrap; }
+  .research-paths { gap: .6rem; font-size: .92rem; }
+  .research-paths .button { padding: .69rem .91rem; }
+  .research-paths__links { flex-basis: 100%; padding: 0; gap: 1.1rem; font-size: .88rem; }
+  .research-home #videos .bar { margin-bottom: .85rem; }
+  .research-home #videos h2 { font-size: clamp(1.53rem, 7.4vw, 2rem); }
+  .research-home .home-materials .book-feature { column-gap: 1rem; }
+}
+@media (max-width: 360px) {
+  .research-home .hero { grid-template-columns: minmax(0, 1fr) 66px; padding-block: 1rem; }
+  /* The full list of appointments stays available in the contact card. */
+  .research-home .hero__roles { display: none; }
+  .research-home .hero__positioning { margin: .35rem 0 .4rem; font-size: .93rem; line-height: 1.4; }
+  .research-home #videos .rv-tools { flex-wrap: nowrap; }
+  .research-home #videos .rv-language { flex-shrink: 0; }
+  .research-home #featured-research { padding-top: .85rem; }
+  .research-home .hero h1 { font-size: 1.5rem; }
+  .research-home .hero__title { font-size: .9rem; }
+  .research-paths { font-size: .84rem; gap: .42rem; }
+  .research-paths .button { padding-inline: .75rem; }
+  .research-home .home-materials .book-feature { grid-template-columns: 78px minmax(0, 1fr); }
+}

@@ -5,9 +5,9 @@ description: Hyun Seok ("Huck") Lee uses operational data, field experiments, an
 keywords: Hyun Seok, Huck, Lee, Operations Management, Supply Chain, Healthcare, Retail, KUBS.
 lang: en
 alternate_url: /ko/
-body_class: home-refined
+body_class: home-refined research-home
 research_videos: true
-extra_css: /assets/themes/twitter/css/home-refinement.css
+extra_css: /assets/themes/twitter/css/research-home.css
 ---
 {% assign profile = site.data.profile %}
 {% assign industry = site.data.industry_collaboration %}
@@ -19,43 +19,18 @@ extra_css: /assets/themes/twitter/css/home-refinement.css
     <h1 id="hero-title">{{ profile.name | replace: '("Huck") Lee', '<span class="hero__name-end">("Huck") Lee</span>' }} <span lang="ko">{{ profile.name_ko }}</span></h1>
     <p class="hero__title">Associate Professor, LSOM &amp; Business Analytics</p>
     <p class="hero__roles">Associate Dean for Research · Department Chair of MS/PhD Programs · KUBS Research Fellow</p>
-    <p class="hero__positioning"><strong class="hero__tagline">{{ profile.positioning_lead }}</strong> {{ profile.positioning }}</p>
-    <nav class="button-row" aria-label="Primary paths">
-      <a class="button" href="{{ '/pages/research.html' | relative_url }}">Explore research</a>
-      <a class="button button--secondary" href="#videos">Watch my research</a>
-      <a class="button button--secondary" href="{{ '/pages/people.html' | relative_url }}" data-analytics-event="people_page_click">Meet the research group</a>
-      <a class="button button--secondary" href="#work-with-organizations" data-analytics-event="organization_pathways_click">Work with organizations</a>
-    </nav>
-    <nav class="hero__utility-links" aria-label="Profile resources">
-      <a href="{{ profile.cv_url }}" data-analytics-event="cv_download">CV</a>
-      <a href="{{ profile.links.google_scholar.url }}" target="_blank" rel="noopener noreferrer" data-analytics-event="google_scholar_click">Google Scholar</a>
-      <a href="{{ '/ko/' | relative_url }}" lang="ko">한국어 소개</a>
+    <p class="hero__positioning">I use field experiments and causal inference to study how drug manufacturers recover from shortages, how retailers keep products on shelves, and how online platforms fulfill orders.</p>
+    <nav class="research-paths" aria-label="Research and profile">
+      <a class="button" href="#videos"><svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14"><path fill="currentColor" d="M1 1v12l10-6z"/></svg>Watch my research</a>
+      <a class="button button--ghost" href="{{ '/pages/research.html#publications' | relative_url }}">Publications</a>
+      <span class="research-paths__links">
+        <a href="{{ profile.cv_url }}" data-analytics-event="cv_download">CV</a>
+        <a href="{{ profile.links.google_scholar.url }}" target="_blank" rel="noopener noreferrer" data-analytics-event="google_scholar_click">Google Scholar</a>
+        <a href="{{ '/ko/' | relative_url }}" lang="ko">한국어 소개</a>
+      </span>
     </nav>
   </div>
   <figure class="hero__portrait"><img src="{{ profile.headshot }}" alt="{{ profile.headshot_alt }}" width="1122" height="1402" fetchpriority="high"></figure>
-</section>
-
-{% include book-feature.html lang='en' %}
-
-<section class="section section--compact section--tinted" id="news" aria-labelledby="news-title">
-  <p class="eyebrow">Recent Updates</p>
-  <h2 id="news-title">Recent news</h2>
-  {% assign recent_news = site.data.news | sort: "date" | reverse %}
-  <ul class="timeline-list">
-    {% for item in recent_news limit:3 %}
-      <li><time datetime="{{ item.date }}">{{ item.date }}</time><span>{% if item.url %}<a href="{{ item.url | relative_url }}">{{ item.text }}</a>{% else %}{{ item.text }}{% endif %}</span></li>
-    {% endfor %}
-  </ul>
-  <p><a href="{{ '/pages/news.html' | relative_url }}" data-analytics-event="news_archive_click">View all updates</a></p>
-</section>
-
-<section class="section" id="research-areas" aria-labelledby="research-areas-title">
-  <p class="eyebrow">Research Areas</p>
-  <h2 id="research-areas-title">Research areas</h2>
-  <div class="card-grid card-grid--four">
-    {% for area in site.data.research_areas %}<article class="card"><h3>{{ area.title }}</h3><p>{{ area.summary }}</p></article>{% endfor %}
-  </div>
-  <p><a href="{{ '/pages/research.html' | relative_url }}">Explore research themes and methods</a></p>
 </section>
 
 <section class="section section--tinted" id="featured-research" aria-labelledby="featured-research-title">
@@ -79,9 +54,28 @@ extra_css: /assets/themes/twitter/css/home-refinement.css
   <p><a class="button button--ghost" href="{{ '/pages/research.html' | relative_url }}">View the full research portfolio</a></p>
 </section>
 
+<section class="section" id="research-areas" aria-labelledby="research-areas-title">
+  <h2 id="research-areas-title">Research Themes</h2>
+  <div class="card-grid card-grid--four">
+    {% for area in site.data.research_areas %}<article class="card"><h3>{{ area.title }}</h3><p>{{ area.summary }}</p></article>{% endfor %}
+  </div>
+  <p><a href="{{ '/pages/research.html' | relative_url }}">Explore research themes and methods</a></p>
+</section>
+
+<section class="section section--compact section--tinted" id="news" aria-labelledby="news-title">
+  <h2 id="news-title">Recent News</h2>
+  {% assign recent_news = site.data.news | sort: "date" | reverse %}
+  <ul class="timeline-list">
+    {% for item in recent_news limit:3 %}
+      <li><time datetime="{{ item.date }}">{{ item.date }}</time><span>{% if item.url %}<a href="{{ item.url | relative_url }}">{{ item.text }}</a>{% else %}{{ item.text }}{% endif %}</span></li>
+    {% endfor %}
+  </ul>
+  <p><a href="{{ '/pages/news.html' | relative_url }}" data-analytics-event="news_archive_click">View all updates</a></p>
+</section>
+
 <section class="section" id="research-group" aria-labelledby="research-group-title">
-  <p class="eyebrow">Research Group &amp; Opportunities</p>
-  <h2 id="research-group-title">Research group</h2>
+  <p class="eyebrow">Students &amp; Opportunities</p>
+  <h2 id="research-group-title">Research Group</h2>
   <p class="lead-text">{{ people.group_intro }}</p>
   <div class="card-grid card-grid--four home-student-grid">
     {% for student in people.current_students %}
@@ -109,8 +103,26 @@ extra_css: /assets/themes/twitter/css/home-refinement.css
   </div>
 </section>
 
-<section class="section section--tinted" id="work-with-organizations" aria-labelledby="work-with-organizations-title">
-  <p class="eyebrow">Work with Organizations</p>
+<section class="section section--tinted" id="books-and-teaching" aria-labelledby="resources-title">
+  <h2 id="resources-title">Books &amp; Teaching Resources</h2>
+  <div class="home-materials">
+    {% include book-feature.html lang='en' %}
+    <article class="home-teaching" aria-labelledby="teaching-feature-title">
+      <p class="eyebrow">In the classroom</p>
+      <h3 id="teaching-feature-title">Where did the shirt go?</h3>
+      <p>The inventory system says a shirt is in stock, but a shopper cannot find it. What should a store manager measure before ordering more?</p>
+      <p><a href="{{ '/' | relative_url }}?video=fitting-room-traffic#videos">Watch the fitting-room study</a></p>
+      <details class="home-details">
+        <summary>Courses by program</summary>
+        <ul>{% for item in site.data.teaching.homepage_cards %}<li><strong>{{ item.title | escape }}</strong> — {{ item.summary | escape }}</li>{% endfor %}</ul>
+      </details>
+      <p><a href="{{ '/pages/teaching.html' | relative_url }}">View teaching portfolio</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="work-with-organizations" aria-labelledby="work-with-organizations-title">
+  <p class="eyebrow">Collaboration &amp; Media</p>
   <h2 id="work-with-organizations-title">Connect research to operating decisions</h2>
   <p class="lead-text">I work with organizations through executive talks and workshops, operational research and advisory projects, and student capstone collaborations.</p>
   <p>Topics include supply-chain resilience, retail and service operations, AI-enabled work, and evaluating the effects of operational changes.</p>
@@ -121,7 +133,7 @@ extra_css: /assets/themes/twitter/css/home-refinement.css
   </nav>
 </section>
 
-<section class="section" id="media-impact-preview" aria-labelledby="media-impact-preview-title">
+<section class="section section--tinted" id="media-impact-preview" aria-labelledby="media-impact-preview-title">
   <p class="eyebrow">Media &amp; Impact</p>
   <h2 id="media-impact-preview-title">Media and essays</h2>
   {% assign latest_selected_media = site.data.media_impact.selected_media | sort: "date" | reverse %}
@@ -159,10 +171,10 @@ extra_css: /assets/themes/twitter/css/home-refinement.css
   <p><a class="button button--ghost" href="{{ '/pages/media.html' | relative_url }}" data-analytics-event="media_impact_click">View Media &amp; Impact</a></p>
 </section>
 
-<section class="section section--compact section--tinted" id="academic-profile" aria-labelledby="academic-profile-title">
+<section class="section section--compact" id="academic-profile" aria-labelledby="academic-profile-title">
   <p class="eyebrow">Academic Profile</p>
-  <h2 id="academic-profile-title">Recognition, service, and teaching</h2>
-  <div class="card-grid card-grid--three academic-overview-grid">
+  <h2 id="academic-profile-title">Recognition and service</h2>
+  <div class="card-grid card-grid--two academic-overview-grid">
     <article class="card academic-overview-card">
       <p class="card-label">Recognition</p>
       <h3>Recent awards and recognition</h3>
@@ -180,14 +192,6 @@ extra_css: /assets/themes/twitter/css/home-refinement.css
         <li>Korean Production and Operations Management Society: Director and Editorial Board Member</li>
       </ul>
       <p><a href="{{ '/pages/award.html' | relative_url }}">View service record</a></p>
-    </article>
-    <article class="card academic-overview-card">
-      <p class="card-label">Teaching</p>
-      <h3>Research training and analytics education</h3>
-      <ul class="compact-list compact-list--stacked">
-        {% for item in site.data.teaching.homepage_cards %}<li>{{ item.home_label | default: item.title }}</li>{% endfor %}
-      </ul>
-      <p><a href="{{ '/pages/teaching.html' | relative_url }}">View teaching history</a></p>
     </article>
   </div>
 </section>

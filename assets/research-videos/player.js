@@ -15,7 +15,8 @@ quote:'<path d="M3 13V6h7v8q0 4-6 5M3 13h7M14 13V6h7v8q0 4-6 5M14 13h7"/>'
 })[name]+'</svg>';
 const initial = new URLSearchParams(location.search).get('video');
 let current = Math.max(0, D.findIndex(d => d.id === initial));
-let L = root.lang === 'ko' ? 1 : 0;
+const englishHome = root.lang === 'en';
+let L = englishHome ? 0 : 1;
 let active = -1;
 const time=v=>Math.floor(v/60)+':'+String(Math.floor(v%60)).padStart(2,'0');
 const say=(a,b)=>L?b:a;
@@ -48,9 +49,11 @@ function renderLists(){
  $('playlist').replaceChildren();
  D.forEach((d,i)=>{
  const b=make('button',$('playlist'),'entry');b.type='button';
- b.setAttribute('aria-label',say('Play ','재생 ')+name(d)+' · '+buttonLabel(d));b.onclick=()=>choose(i,true);
+ b.setAttribute('aria-label',say('Play ','재생 ')+name(d)+(englishHome?' · '+d.abbr+' · '+d.year:'')+' · '+buttonLabel(d));b.onclick=()=>choose(i,true);
  const im=make('img',b,'thumb');im.loading='lazy';im.alt='';im.src=d.cover;
- const wrap=make('span',b);make('span',wrap,'topic',name(d));
+ const wrap=make('span',b);
+ if (englishHome) make('span',wrap,'paper-venue',d.abbr+' · '+d.year).lang='en';
+ make('span',wrap,'topic',name(d));
  make('span',wrap,'label').innerHTML=icon(d.voice?'vol':'silent')+time(d.duration)+' · '+buttonLabel(d);
  });
 }
@@ -80,7 +83,7 @@ function updateToggle(){
 }
 function redraw(){
  root.lang=L?'ko':'en';
- $('featured').textContent=say('Selected research','주요 연구');
+ $('featured').textContent=say(englishHome ? 'Featured Research & Videos' : 'Selected research','주요 연구');
  $('description').textContent=say('Five papers · English and Korean captions','논문 5편 · 영어 및 한국어 자막');
  $('lang').textContent=say('한국어','English');
  $('lang').lang=L?'en':'ko';
