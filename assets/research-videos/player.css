@@ -27,7 +27,8 @@
 #videos [hidden] { display:none!important }
 #videos .poster { background:var(--paper); color:#102b3a; container-type:inline-size }
 #videos .poster .illustration { width:48%; height:77%; position:absolute; object-fit:contain; object-position:center; right:2.9%; top:12% }
-#videos .poster .info { position:absolute; left:5.2%; top:10%; width:42.5%; height:80%; display:flex; flex-direction:column; align-items:flex-start; justify-content:space-between; gap:2% }
+/* The theme also uses .info for blue notices. Keep that padding out of the poster. */
+#videos .poster .info { background:transparent; border:0; padding:0; position:absolute; left:5.2%; top:10%; width:42.5%; height:80%; display:flex; flex-direction:column; align-items:flex-start; justify-content:space-between; gap:2% }
 #videos .kicker { font:700 clamp(.75rem,1.3vw,.86rem)/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; font-size:2.07cqw; color:var(--mint); letter-spacing:.08em; text-transform:uppercase }
 #videos .poster .q { font-size:5.3cqw; line-height:1.1; letter-spacing:-.046em; font-weight:750; max-width:100%; text-wrap:balance }
 #videos .poster .q:lang(ko) { font-size:4.65cqw; line-height:1.28 }
