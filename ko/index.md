@@ -251,8 +251,11 @@ extra_css: /assets/themes/twitter/css/home-refinement.css
   <div class="card-grid card-grid--three academic-overview-grid">
     <article class="card academic-overview-card">
       <p class="card-label">연구와 수상</p>
-      <h3>최근 연구 성과와 인정</h3>
+      <h3>최근 연구·교육 성과</h3>
       <ul class="compact-list compact-list--stacked">
+        {% for item in site.data.awards_service.teaching_recognition limit:1 %}
+          <li><strong>{{ item.date | slice: 3, 4 }}</strong> {{ item.label_ko | default: item.label }}</li>
+        {% endfor %}
         <li><strong>2026</strong> 한국생산운영관리학회 추계학술대회 최우수논문상·우수논문상 (공동연구)</li>
         <li><strong>2026</strong> 한국기업경영학회 최우수논문상</li>
         <li><strong>2026</strong> SK Distinguished Research Award</li>

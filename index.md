@@ -179,7 +179,12 @@ extra_css: /assets/themes/twitter/css/research-home.css
       <p class="card-label">Recognition</p>
       <h3>Recent awards and recognition</h3>
       <ul class="compact-list">
-        {% for item in site.data.awards_service.selected_awards limit:3 %}<li><span class="compact-list__meta">{{ item.date }}</span><span>{{ item.label }}</span></li>{% endfor %}
+        {% assign awards = site.data.awards_service %}
+        {% assign latest_teaching = awards.teaching_recognition | slice: 0, 1 %}
+        {% assign highlights = latest_teaching | concat: awards.selected_awards %}
+        {% for item in highlights limit:4 %}
+          <li><span class="compact-list__meta">{{ item.date }}</span><span>{{ item.label }}</span></li>
+        {% endfor %}
       </ul>
       <p><a href="{{ '/pages/award.html' | relative_url }}">View awards and service</a></p>
     </article>
