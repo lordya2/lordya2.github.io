@@ -1,0 +1,37 @@
+/* Chapter 14 and the KASBA anniversary launch. */
+.om-launch { overflow-wrap: anywhere; }
+.om-launch:lang(ko) { word-break: keep-all; }
+.om-launch > .section { padding-block: 2.25rem 4rem; }
+.om-route { display: flex; justify-content: space-between; gap: 1rem; font-weight: 700; font-size: .95rem; }
+.om-section-name { margin: 2.25rem 0 1rem; font-size: 1.5rem; font-weight: 800; line-height: 1.25; letter-spacing: -.03em; }
+.om-launch .book-feature { grid-template-columns: 205px minmax(0, 1fr); gap: 2.8rem; padding-block: 2rem 2.5rem; }
+.om-launch .book-feature__cover { max-width: 205px; }
+.om-launch h1 { margin: .5rem 0 .7rem; font-size: clamp(1.9rem, 3.5vw, 2.4rem); letter-spacing: -.035em; }
+.om-launch .book-feature__subtitle { margin-bottom: .4rem; font-size: 1.2rem; line-height: 1.4; }
+.om-launch .book-feature__subtitle + p, .om-launch .om-meta { margin: .4rem 0 .75rem; color: var(--muted); font-size: .93rem; }
+.om-launch .link-row { gap: .65rem 1.6rem; font-size: .96rem; font-weight: 700; }
+.om-launch #chapter-14 { padding-top: 1.9rem; border-top: 1px solid var(--border); }
+.om-launch h2 { max-width: none; line-height: 1.25; font-size: clamp(1.55rem, 3vw, 2.1rem); text-wrap: balance; }
+.om-launch #om-event { margin: 2.2rem 0 .25rem; font-size: 1.5rem; }
+.om-columns, .om-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem; }
+.om-columns p, .om-photos figure { margin: 0; }
+.om-photos { margin-top: 1.5rem; gap: 1.15rem; }
+.om-photos a, .om-photos img { display: block; }
+.om-photos img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: .8rem; }
+.om-reps { object-position: 52% 61%; }
+.om-authors { object-position: 73% center; }
+.om-launch h3 { margin: 1.6rem 0 .75rem; font-size: 1.08rem; }
+.om-launch .om-times { font-weight: 500; column-gap: 2rem; }
+.om-times b { font-variant-numeric: tabular-nums; margin-right: .4rem; }
+.om-sources { margin-top: 1.4rem; padding-top: 1.2rem; border-top: 1px solid var(--border); }
+@media (max-width: 790px) {
+  .om-columns, .om-photos { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .om-launch .book-feature { grid-template-columns: 140px minmax(0, 1fr); gap: 1.5rem; }
+}
+@media (max-width: 560px) {
+  .om-launch > .section { padding-block: 1.5rem 2.5rem; }
+  .om-launch .book-feature { grid-template-columns: minmax(0, 1fr); padding-block: 1.4rem 1.9rem; }
+  .om-launch .book-feature__cover { max-width: 147px; }
+  .om-launch .link-row { align-items: flex-start; flex-direction: column; }
+  .om-columns { gap: .85rem; }
+}

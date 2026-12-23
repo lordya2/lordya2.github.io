@@ -119,6 +119,7 @@ extra_css: /assets/themes/twitter/css/research-home.css
       <p><a href="{{ '/pages/teaching.html' | relative_url }}">View teaching portfolio</a></p>
     </article>
   </div>
+  {% include om-textbook.html %}
 </section>
 
 <section class="section" id="work-with-organizations" aria-labelledby="work-with-organizations-title">

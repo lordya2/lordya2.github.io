@@ -1,0 +1,55 @@
+{% assign om = site.data.om_textbook %}
+{% assign copy = om[page.lang] %}
+<article class="conference-update om-launch">
+  <div class="section">
+    <div class="om-route">
+      {% if page.lang == 'ko' %}
+      <a href="{{ '/ko/#updates' | relative_url }}">← 최근 소식</a>
+      <a href="{{ page.alternate_url | relative_url }}" lang="en" hreflang="en">English ↗</a>
+      {% else %}
+      <a href="{{ '/#news' | relative_url }}">← Recent News</a>
+      <a href="{{ page.alternate_url | relative_url }}" lang="ko" hreflang="ko">한국어 ↗</a>
+      {% endif %}
+    </div>
+    <p class="om-section-name">{{ copy.books | escape }}</p>
+    {% include om-textbook.html full=true %}
+    <section id="chapter-14" aria-labelledby="om-question">
+      <p class="eyebrow">{{ copy.ch | escape }}</p>
+      <h2 id="om-question">{{ copy.opening | escape }}</h2>
+      <div class="om-columns">
+        <p>{{ copy.p1 | escape }}</p>
+        <p>{{ copy.p2 | escape }}</p>
+      </div>
+    </section>
+    <section aria-labelledby="om-event">
+      <h2 id="om-event">{{ copy.event | escape }}</h2>
+      <p class="om-meta">{{ copy.date | escape }}</p>
+      <p>{{ copy.body | escape }}</p>
+      <div class="om-photos">
+        <figure>
+          <a href="{{ om.recording }}&amp;t=3190s" target="_blank" rel="noopener noreferrer" aria-label="{{ copy.cap1 | escape }} · {{ copy.video }} 53:10">
+            <img class="om-reps" src="{{ om.launch | relative_url }}" width="1536" height="1152" alt="{{ copy.a1 | escape }}" loading="lazy">
+          </a>
+          <figcaption>{{ copy.cap1 | escape }}</figcaption>
+        </figure>
+        <figure>
+          <a href="{{ om.recording }}&amp;t=3318s" target="_blank" rel="noopener noreferrer" aria-label="{{ copy.cap2 | escape }} · {{ copy.video }} 55:18">
+            <img class="om-authors" src="{{ om.authors | relative_url }}" width="1536" height="709" alt="{{ copy.a2 | escape }}" loading="lazy">
+          </a>
+          <figcaption>{{ copy.cap2 | escape }}</figcaption>
+        </figure>
+      </div>
+      <h3 id="om-recording">{{ copy.video }}</h3>
+      <nav class="link-row om-times" aria-labelledby="om-recording">
+        <a href="{{ om.recording }}&amp;t=2977s" target="_blank" rel="noopener noreferrer"><b>49:37</b> {{ copy.secs[0] }}</a>
+        <a href="{{ om.recording }}&amp;t=3049s" target="_blank" rel="noopener noreferrer"><b>50:49</b> {{ copy.secs[1] }}</a>
+        <a href="{{ om.recording }}&amp;t=3318s" target="_blank" rel="noopener noreferrer"><b>55:18</b> {{ copy.secs[2] }}</a>
+      </nav>
+      <div class="link-row om-sources">
+        <a href="{{ om.event_url }}" target="_blank" rel="noopener noreferrer">{{ copy.page }}</a>
+        <a href="{{ om.report_url }}" target="_blank" rel="noopener noreferrer">{{ copy.report }}</a>
+        <a href="{{ om.catalog }}" target="_blank" rel="noopener noreferrer">{{ copy.source }}</a>
+      </div>
+    </section>
+  </div>
+</article>
