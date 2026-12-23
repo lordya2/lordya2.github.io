@@ -15,6 +15,13 @@
 .home-refined .book-feature__cover { max-width: 130px; }
 .home-refined .book-feature h2 { margin-bottom: .65rem; }
 .home-refined .book-feature__content > p:not(.eyebrow):not(.book-feature__subtitle) { margin: .65rem 0 1rem; }
+.research-home #om-textbook { margin-top: 2rem; padding-bottom: 0; }
+.home-refined #om-textbook .link-row { gap: .6rem 1.4rem; font-size: .95rem; font-weight: 700; }
+.home-refined #om-textbook .book-feature__content { overflow-wrap: anywhere; }
+@media (max-width: 480px) {
+  .home-refined #om-textbook { grid-template-columns: minmax(0, 1fr); }
+  .home-refined #om-textbook .book-feature__cover { max-width: 120px; }
+}
 .home-refined .timeline-list li { grid-template-columns: 8.25rem minmax(0, 1fr); gap: 1rem; padding: .8rem 0; }
 .home-quick-links { display: flex; flex-wrap: wrap; gap: .6rem 1.5rem; width: min(var(--max), calc(100% - 2rem)); margin: 0 auto; padding: 1.25rem 0; border-bottom: 1px solid var(--border); }
 .home-quick-links a { font-weight: 750; }

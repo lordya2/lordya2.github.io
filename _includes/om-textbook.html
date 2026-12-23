@@ -1,0 +1,22 @@
+{% assign textbook = site.data.om_textbook %}
+{% assign volume = textbook[page.lang] %}
+<section id="om-textbook" class="book-feature{% unless include.full %} section section--compact{% endunless %}" aria-labelledby="om-title">
+  <a class="book-feature__cover" href="{{ textbook.catalog }}" target="_blank" rel="noopener noreferrer">
+    <img src="{{ textbook.cover | relative_url }}" alt="{{ volume.photo | escape }}" width="500" height="678"{% unless include.full %} loading="lazy"{% endunless %}>
+  </a>
+  <div class="book-feature__content">
+    <p class="eyebrow">{% if page.lang == 'ko' and include.full != true %}{{ volume.books }} · {% endif %}{{ volume.category }}</p>
+    {% if include.full %}
+    <h1 id="om-title">{{ volume.title | escape }}</h1>
+    {% else %}
+    <h2 id="om-title">{{ volume.title | escape }}</h2>
+    {% endif %}
+    <p class="book-feature__subtitle">{{ volume.ch | escape }}</p>
+    <p>{{ volume.by | escape }}</p>
+    <p>{{ volume.detail | escape }}</p>
+    <div class="link-row">
+      <a href="{{ textbook.catalog }}" target="_blank" rel="noopener noreferrer">{{ volume.read }}</a>
+      <a href="{% if include.full %}#chapter-14{% else %}{{ volume.url | relative_url }}{% endif %}">{{ volume.more }} {% if include.full %}↓{% else %}→{% endif %}</a>
+    </div>
+  </div>
+</section>

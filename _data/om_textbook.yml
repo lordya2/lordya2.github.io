@@ -1,0 +1,65 @@
+catalog: https://www.aladin.co.kr/shop/wproduct.aspx?ISBN=9791193667392
+recording: https://www.youtube.com/watch?v=RwVWTYBntCU
+event_url: https://kasba.or.kr/sub/mainboard/detail?id=29406
+report_url: https://www.mk.co.kr/news/society/12240649
+cover: /assets/books/operations-management-2026.jpg
+launch: /assets/events/kasba-2026/launch.webp
+authors: /assets/events/kasba-2026/authors.webp
+ko:
+  url: /ko/updates/2026-operations-management/
+  books: 교재 및 저서
+  category: 교과서 · 공저
+  title: 생산운영관리
+  ch: 제14장 「대기행렬」 · 이현석
+  by: 한국생산운영관리학회 편 · 학지사비즈 · 2026년 12월 15일
+  detail: 한국경영학회가 창립 70주년을 맞아 여덟 개 분야의 학회와 함께 펴낸 경영학총서 중 한 권입니다.
+  photo: 한국경영학회 70주년 경영학총서 『생산운영관리』 표지
+  read: 도서 소개와 목차
+  more: 제14장과 발간 기념식
+  opening: 식당 앞의 줄이 사라지면 더 빨리 앉을 수 있을까?
+  p1: 토요일 저녁에 성수동의 한 식당을 찾았는데 앞에 28팀이 기다리고 있습니다. 휴대폰으로 대기를 등록하고 동네를 한 바퀴 돌면 식당 앞에 서 있는 시간은 줄어듭니다. 하지만 자리에 앉는 시각은 그대로일 수 있습니다. 식당에서는 무엇을 측정해야 손님의 경험이 나아졌는지 알 수 있을까요?
+  p2: 이현석 교수는 제14장에서 손님이 도착하는 간격과 서비스에 걸리는 시간이 들쭉날쭉할 때 대기시간이 어떻게 달라지는지 설명합니다. 인천국제공항 사례에서는 신원 확인이 빨라져도 보안검색대 앞에 새로 줄이 생길 수 있다는 점을 짚습니다.
+  event: 경영학총서 발간 기념식
+  date: 2026년 12월 22일 · 페어몬트 앰배서더 서울
+  body: 이현석 교수는 서울에서 열린 한국경영학회 창립 70주년 기념식에 참석했습니다. 이날 행사에서는 『생산운영관리』를 비롯해 경영학의 여덟 분야를 다룬 교과서 여덟 권을 소개했습니다.
+  a1: 한국경영학회 기념식 무대에서 학회 대표와 편집진이 총서를 들고 서 있다.
+  a2: 집필진이 무대에 합류한 총서 발간 기념촬영 장면.
+  cap1: 학회 대표와 편집진 · 사진 이현석
+  cap2: 집필진 기념촬영 · 한국경영학회 유튜브 중계 화면
+  video: 한국경영학회 공식 영상
+  secs:
+  - 총서 발간 기념식
+  - 발간 취지 소개
+  - 집필진 기념촬영
+  page: 학회 행사 안내
+  report: 매일경제 행사 보도
+  source: 표지 출처 · 학지사비즈, 알라딘 제공
+en:
+  url: /updates/2026-operations-management/
+  books: Books & Teaching Resources
+  category: Textbook · Coauthor · In Korean
+  title: Operations Management
+  ch: Chapter 14, “Queueing” · Hyun Seok Lee
+  by: 생산운영관리 · 학지사비즈 · December 15, 2026
+  detail: The Korean Production and Operations Management Society (KOPOMS) edited this volume for the 70th anniversary series of the Korean Academic Society of Business Administration (KASBA).
+  photo: The teal cover of the Korean textbook Operations Management
+  read: Book and contents (Korean)
+  more: Chapter 14 and the launch
+  opening: If the line disappears, do diners get a table sooner?
+  p1: It’s Saturday evening in Seongsu, Seoul. There are 28 parties ahead of you at a restaurant. You join the waitlist on your phone and go for a walk. You spend less time standing outside, but you may sit down at exactly the same time. How would the restaurant know whether the change helped?
+  p2: Huck Lee uses this example in Chapter 14 to explore how variation in arrivals and service times affects waiting. A case on Incheon International Airport asks why faster identity checks might simply move the line to security screening.
+  event: The launch of the textbook series
+  date: December 22, 2026 · Fairmont Ambassador Seoul
+  body: Huck Lee joined fellow authors at KASBA’s 70th anniversary celebration in Seoul. KASBA and eight academic societies introduced eight textbooks, each devoted to a different field of business.
+  a1: Society representatives and editors hold copies of the textbooks at the anniversary ceremony.
+  a2: Contributing authors join the editors for a group photo on stage.
+  cap1: Society representatives and editors · Photo by Huck Lee
+  cap2: Contributing authors on stage · KASBA YouTube broadcast
+  video: KASBA recording in Korean
+  secs:
+  - Book launch
+  - About the series
+  - Authors’ group photo
+  page: KASBA event details
+  report: Maeil Business Newspaper
+  source: Cover from 학지사비즈 via Aladin

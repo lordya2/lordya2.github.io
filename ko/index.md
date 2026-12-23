@@ -58,6 +58,8 @@ extra_css: /assets/themes/twitter/css/home-refinement.css
   <p class="section-actions"><a href="{{ '/pages/news.html' | relative_url }}" data-analytics-event="news_archive_click">전체 소식 보기 <span class="ko-link-note">(영문)</span></a></p>
 </section>
 
+{% include om-textbook.html %}
+
 <nav class="home-quick-links" aria-label="방문 목적별 안내">
   <a href="#students">예비학생 · 연구 참여</a>
   <a href="#industry">기업·기관 · 강연과 협력</a>
