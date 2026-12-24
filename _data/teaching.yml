@@ -17,14 +17,7 @@ homepage_cards:
     summary: 'Operations Management, Service Operations Management, Business Statistics, and Business Analytics.'
     title_ko: '학부'
     summary_ko: '운영관리, 서비스 운영관리, 경영통계와 Business Analytics를 가르칩니다.'
-teaching_awards:
-  - 'KUBS Teaching Award (Korea MBA Operations Management), Korea University, 12/2026.'
-  - 'Excellence in Teaching Award (Operations Management), Korea University, 08/2026 and 11/2023.'
-  - 'KUBS Teaching Award (Global MBA Operations Management), Korea University, 06/2026 and 06/2024.'
-  - 'Excellence in Teaching Award (Business Statistics; 2 sessions), Korea University, 05/2026.'
-  - 'Seok-Top Award for Teaching Excellence, Korea University, 11/2025, 06/2024, and 11/2022.'
-  - 'Excellence in Teaching Award, Korea University, for Business Statistics (11/2025 and 04/2022) and Service Operations Management (11/2021).'
-  - 'Betty and Forrest Simmons Excellence in Graduate Teaching Award, College of Business, Oregon State University, 06/2019.'
+# Teaching awards are shared with the Awards page in awards_service.yml.
 institutions:
   - name: 'Korea University Business School'
     courses:

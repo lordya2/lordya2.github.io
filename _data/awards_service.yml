@@ -13,22 +13,22 @@ selected_awards:
     label: 'Best Paper Award, Korea Corporation Management Association'
   - date: '05/2026'
     label: 'M&SOM 2025 Meritorious Service Award, INFORMS'
-  - date: '03/2026'
-    label: 'SK Distinguished Research Award, Korea University Business School'
+  - label: 'SK Distinguished Research Award'
+    label_ko: 'SK 논문상'
+    institution: 'Korea University Business School'
+    dates: ['Mar 2026', 'Sep 2021', 'Mar 2021']
   - date: '08/2023'
     label: 'Best Paper Award, Korean Academic Society of Business Administration Convergence Conference'
   - date: '05/2023'
     label: 'Young Scholar Prize, Korean Production and Operations Management Society'
   - date: '08/2022'
     label: 'MK Emerging Scholar Paper Award, Maeil Business Newspress'
-  - date: '06/2022'
-    label: 'UTD Distinguished Research Award, Korea University Business School'
+  - label: 'UTD Distinguished Research Award'
+    label_ko: 'UTD 논문상'
+    institution: 'Korea University Business School'
+    dates: ['Jun 2022', 'Mar 2022']
   - date: '05/2022'
     label: 'Seok-Top Award for Research Excellence, Korea University'
-  - date: '03/2022'
-    label: 'UTD Distinguished Research Award, Korea University Business School'
-  - date: '09/2021; 03/2021'
-    label: 'SK Distinguished Research Award, Korea University Business School'
   - date: '06/2020'
     label: 'Prominent Scholar Award, College of Business, Oregon State University'
   - date: '11/2018'
@@ -41,24 +41,42 @@ selected_awards:
     label: 'Kenan-Flagler Business School PhD Financial Award'
   - date: '2004-2011'
     label: 'Full scholarships from Korea University Business School, Alumni Association of Korea University, Cheonman Scholarship Association, and Korea Sanhak Foundation'
+# Each date represents one award. Include a date twice for two separately awarded sections.
 teaching_recognition:
-  - date: '12/2026'
-    label: 'KUBS Teaching Award (Korea MBA Operations Management), Korea University'
-    label_ko: 'KUBS Teaching Award (Korea MBA 생산운영관리)'
-  - date: '08/2026; 11/2023'
-    label: 'Excellence in Teaching Award (Operations Management), Korea University'
-  - date: '06/2026; 06/2024'
-    label: 'KUBS Teaching Award (Global MBA Operations Management), Korea University'
-  - date: '05/2026'
-    label: 'Excellence in Teaching Award (Business Statistics; 2 sessions), Korea University'
-  - date: '11/2025; 06/2024; 11/2022'
-    label: 'Seok-Top Award for Teaching Excellence, Korea University'
-  - date: '11/2025; 04/2022'
-    label: 'Excellence in Teaching Award (Business Statistics), Korea University'
-  - date: '11/2021'
-    label: 'Excellence in Teaching Award (Service Operations Management), Korea University'
-  - date: '06/2019'
-    label: 'Betty and Forrest Simmons Excellence in Graduate Teaching Award, College of Business, Oregon State University'
+  - label: 'KUBS Teaching Award'
+    label_ko: 'KUBS Teaching Award'
+    institution: 'Korea University Business School'
+    course: 'Operations Management'
+    groups:
+      - name: 'Korea MBA'
+        short: 'KMBA'
+        dates: ['Dec 2026']
+      - name: 'Global MBA'
+        short: 'GMBA'
+        dates: ['Jun 2026', 'Jun 2024']
+  - label: 'Seok-Top Award for Teaching Excellence'
+    label_ko: '석탑강의상'
+    institution: 'Korea University'
+    groups:
+      - name: 'Operations Management'
+        dates: ['Nov 2025', 'Jun 2024', 'Nov 2022']
+      - name: 'Service Operations Management'
+        dates: ['Nov 2022']
+      - name: 'Business Statistics'
+        dates: ['Nov 2022']
+  - label: 'Excellence in Teaching Award'
+    label_ko: '우수강의상'
+    institution: 'Korea University'
+    groups:
+      - name: 'Business Statistics'
+        dates: ['May 2026', 'May 2026', 'Nov 2025', 'Apr 2022']
+      - name: 'Operations Management'
+        dates: ['Aug 2026', 'Nov 2023']
+      - name: 'Service Operations Management'
+        dates: ['Nov 2021']
+  - label: 'Betty and Forrest Simmons Excellence in Graduate Teaching Award'
+    institution: 'College of Business, Oregon State University'
+    date: 'Jun 2019'
 editorial_appointments:
   - 'Journal of Operations Management: Incoming Associate Editor (effective January 1, 2027)'
 editorial_appointments_ko:

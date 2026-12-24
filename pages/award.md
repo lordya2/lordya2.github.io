@@ -14,12 +14,13 @@ description: Awards, teaching recognition, professional service, editorial board
   <ul class="timeline-list">
     {% for item in data.selected_awards %}
       <li>
-        <time>{{ item.date }}</time>
-        <span>{{ item.label }}{% if item.paper_title %}<br><em>{{ item.paper_title }}</em>{% endif %}{% if item.url %}<br><a href="{{ item.url | relative_url }}">View award details</a>{% endif %}</span>
+        {% if item.dates %}<strong class="compact-list__meta">{{ item.dates.size }} awards</strong>{% else %}<time>{{ item.date }}</time>{% endif %}
+        <span>{% if item.dates %}<strong>{{ item.label | escape }}</strong>, {{ item.institution | escape }}<br>{{ item.dates | join: " · " }}{% else %}{{ item.label }}{% endif %}{% if item.paper_title %}<br><em>{{ item.paper_title }}</em>{% endif %}{% if item.url %}<br><a href="{{ item.url | relative_url }}">View award details</a>{% endif %}</span>
       </li>
     {% endfor %}
   </ul>
-  <h2>Teaching Recognition</h2><ul class="timeline-list">{% for item in data.teaching_recognition %}<li><time>{{ item.date }}</time><span>{{ item.label }}</span></li>{% endfor %}</ul>
+  <h2>Teaching Recognition</h2>
+  {% include teaching-recognition.html %}
   <h2>Professional Service</h2><ul>{% for item in data.professional_service %}<li>{{ item }}</li>{% endfor %}</ul>
   <h2>Editorial Appointments</h2><ul>{% for item in data.editorial_appointments %}<li>{{ item }}</li>{% endfor %}</ul>
   <h2>Editorial Review Boards</h2><ul>{% for item in data.editorial_review_boards %}<li>{{ item }}</li>{% endfor %}</ul>

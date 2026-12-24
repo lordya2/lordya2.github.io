@@ -1,0 +1,17 @@
+<ul class="timeline-list">
+  {% for award in site.data.awards_service.teaching_recognition %}
+    {% assign total = 0 %}
+    {% for group in award.groups %}{% assign total = total | plus: group.dates.size %}{% endfor %}
+    <li>
+      {% if award.groups %}<strong class="compact-list__meta">{{ total }} awards</strong>{% else %}<time>{{ award.date }}</time>{% endif %}
+      <span>
+        <strong>{{ award.label | escape }}</strong>{% if award.course %} · {{ award.course | escape }}{% endif %}, {{ award.institution | escape }}
+        {% for group in award.groups %}
+          <br>{{ group.name | escape }}{% if group.short %} ({{ group.short }}){% endif %} · <strong>{{ group.dates.size }} award{% if group.dates.size != 1 %}s{% endif %}</strong>
+          {% assign months = group.dates | group_by_exp: "month", "month" %}
+          <span class="muted">({% for month in months %}{{ month.name }}{% if month.items.size > 1 %}, {{ month.items.size }} sections{% endif %}{% unless forloop.last %} · {% endunless %}{% endfor %})</span>
+        {% endfor %}
+      </span>
+    </li>
+  {% endfor %}
+</ul>
