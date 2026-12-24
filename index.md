@@ -178,13 +178,11 @@ extra_css: /assets/themes/twitter/css/research-home.css
   <div class="card-grid card-grid--two academic-overview-grid">
     <article class="card academic-overview-card">
       <p class="card-label">Recognition</p>
-      <h3>Recent awards and recognition</h3>
-      <ul class="compact-list">
-        {% assign awards = site.data.awards_service %}
-        {% assign latest_teaching = awards.teaching_recognition | slice: 0, 1 %}
-        {% assign highlights = latest_teaching | concat: awards.selected_awards %}
-        {% for item in highlights limit:4 %}
-          <li><span class="compact-list__meta">{{ item.date }}</span><span>{{ item.label }}</span></li>
+      <h3>Selected honors and awards</h3>
+      <ul class="compact-list compact-list--stacked">
+        {% include award-totals.html lang="en" %}
+        {% for item in site.data.awards_service.selected_awards limit:3 %}
+          <li><span class="compact-list__meta">{{ item.date }}</span> {{ item.label }}</li>
         {% endfor %}
       </ul>
       <p><a href="{{ '/pages/award.html' | relative_url }}">View awards and service</a></p>

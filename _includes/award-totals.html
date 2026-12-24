@@ -1,0 +1,24 @@
+{% assign honors = site.data.awards_service %}
+<li>
+  {% for award in honors.teaching_recognition %}
+    {% if award.groups %}
+      {% assign total = 0 %}
+      {% for group in award.groups %}{% assign total = total | plus: group.dates.size %}{% endfor %}
+      {% unless forloop.first %}<br>{% endunless %}
+      {% if include.lang == 'ko' %}{{ award.label_ko | escape }} <strong class="compact-list__meta">{{ total }}회</strong>{% else %}{{ award.label | escape }} · <strong class="compact-list__meta">{{ total }} awards</strong>{% endif %}
+      {% if award.course %}
+        <br><span class="muted">{% for group in award.groups %}{{ group.short }} {{ group.dates.size }}{% if include.lang == 'ko' %}회{% endif %}{% unless forloop.last %} · {% endunless %}{% endfor %}</span>
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+</li>
+<li>
+  {% assign research_count = 0 %}
+  {% for award in honors.selected_awards %}
+    {% if award.dates %}
+      {% if research_count > 0 %}<br>{% endif %}
+      {% if include.lang == 'ko' %}{{ award.label_ko | escape }} <strong class="compact-list__meta">{{ award.dates.size }}회</strong>{% else %}{{ award.label | escape }} · <strong class="compact-list__meta">{{ award.dates.size }} awards</strong>{% endif %}
+      {% assign research_count = research_count | plus: 1 %}
+    {% endif %}
+  {% endfor %}
+</li>
