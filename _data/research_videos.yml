@@ -243,56 +243,56 @@
   - Offering more varieties of one brand tended to lift sales of its existing items and reduce sales of competing brands’ items. The
     cheese aisle illustrates why it pays to look at individual products and their margins.
   - 한 브랜드의 상품 종류가 늘면 같은 브랜드의 기존 상품 매출은 오르고 경쟁 브랜드의 상품 매출은 내려가는 경향이 있었습니다. 치즈 진열대 사례로 개별 매출과 마진을 함께 봐야 하는 이유를 설명합니다.
-  duration: 59
-  voice: false
+  duration: 43
+  voice: true
   cover: /assets/research-videos/product-variety.png
   subs:
   - - 0
     - Your grocery store has room for one more cheese.
     - 치즈 진열대에 한 칸이 남았습니다.
-  - - 3.7083
+  - - 2.9583
     - Should you give that space to brand A or brand B?
     - A와 B 중 어느 브랜드를 늘리시겠어요?
-  - - 7.5
+  - - 5.5833
     - Either way, you add one item.
     - 어느 쪽이든 품목은 하나 늘어납니다.
-  - - 10.25
+  - - 7.8333
     - What happens to the cheeses already on the shelf?
     - 이미 진열된 치즈의 매출은 어떻게 될까요?
-  - - 14.5
+  - - 10.1667
     - My coauthors and I studied sales of individual products
     - 저희는 미국의 한 식료품 체인에서
-  - - 18.9167
+  - - 13.1667
     - at a U.S. grocery chain.
     - 개별 상품의 매출을 분석했습니다.
-  - - 21.75
+  - - 15.0417
     - When a brand offered more variety,
     - 한 브랜드의 상품 종류가 늘면
-  - - 24.7083
+  - - 16.9583
     - sales of its existing products tended to rise.
     - 같은 브랜드의 기존 상품 매출이 오르는 경향이 있었습니다.
-  - - 28.75
+  - - 19.9583
     - Sales of competing brands’ products tended to fall.
     - 경쟁 브랜드의 상품 매출은 내려가는 경향이 있었습니다.
-  - - 32.7917
+  - - 23.125
     - Both changes can hide inside a single sales total.
     - 총매출만 보면 두 변화가 가려질 수 있습니다.
-  - - 36.75
+  - - 26.375
     - The size of the effect varied across categories.
     - 효과의 크기는 상품군마다 달랐습니다.
-  - - 39.9583
+  - - 28.75
     - High-margin products showed the strongest positive response.
     - 마진이 높은 상품에서 매출 증가 효과가 가장 컸습니다.
-  - - 44.0
+  - - 31.8333
     - So, back to the cheese aisle.
     - 치즈 진열대로 돌아가 보죠.
-  - - 46.75
+  - - 33.4167
     - I’d check which items gain sales and which ones lose them.
     - 어떤 상품의 매출이 늘고 줄지 살펴보겠습니다.
-  - - 51.0
+  - - 36.7917
     - Then I’d compare their margins.
     - 그다음 각 상품의 마진을 비교하겠습니다.
-  - - 54.125
+  - - 38.5
     - That’s how I’d decide what deserves the last spot on the shelf.
     - 이렇게 마지막 한 칸에 놓을 상품을 정하겠습니다.
   video: /assets/research-videos/product-variety.mp4
@@ -310,56 +310,56 @@
   - Mandatory reporting helped ease drug shortages most when two suppliers competed. This tells us where reporting helped most, while
     the ideal number of suppliers remains an open question.
   - 의약품 공급 차질을 의무적으로 보고하게 한 정책은 두 공급사가 경쟁하는 시장에서 효과가 가장 컸습니다. 시장에 공급사가 몇 곳 있어야 가장 좋은지는 별도의 연구 질문입니다.
-  duration: 60
-  voice: false
+  duration: 45
+  voice: true
   cover: /assets/research-videos/drug-shortage-transparency.png
   subs:
   - - 0
     - A drug manufacturer spots a production problem.
     - 제약회사가 생산 차질을 발견했습니다.
-  - - 3.125
+  - - 3.1667
     - Could an early warning shorten the time a medicine is in short supply?
     - 미리 알리면 의약품 부족 기간이 짧아질까요?
-  - - 7.75
+  - - 6.625
     - We studied what happened when the United States and Canada
     - 미국과 캐나다의 경우를 살펴봤습니다.
-  - - 11.875
+  - - 9.3333
     - required manufacturers to report supply interruptions.
     - 제약회사의 공급 차질 보고가 의무화된 뒤였죠.
-  - - 15.75
+  - - 12.4583
     - We measured how long each shortage lasted
     - 개별 공급 부족 사태가 얼마나 지속됐는지,
-  - - 19.2083
+  - - 14.6667
     - and how many days each drug was in short supply per year.
     - 약마다 연간 며칠씩 공급이 부족했는지 측정했습니다.
-  - - 24.0
+  - - 18.3333
     - Reporting helped ease shortages.
     - 의무보고는 공급 부족을 완화했습니다.
-  - - 26.75
+  - - 20.4167
     - So we asked where the policy made the biggest difference.
     - 그렇다면 어떤 시장에서 효과가 가장 컸을까요?
-  - - 31.0
+  - - 23.375
     - With a single supplier, the effect was relatively small.
     - 공급사가 한 곳일 때는 효과가 상대적으로 작았고,
-  - - 35.3333
+  - - 26.8333
     - With two competing suppliers, it was strongest.
     - 두 곳이 경쟁할 때 가장 컸습니다.
-  - - 39.0
+  - - 29.625
     - As competition increased beyond that point,
     - 그보다 경쟁이 더 치열해지자
-  - - 42.3333
+  - - 31.9167
     - the benefit of mandatory reporting got smaller.
     - 의무보고의 효과가 다시 작아졌습니다.
-  - - 46.0
+  - - 34.7083
     - Does that make two suppliers ideal?
     - 그렇다면 공급사가 두 곳일 때가 이상적일까요?
-  - - 49.1667
+  - - 36.625
     - Our study can’t answer that question.
     - 이 연구로는 그 질문에 답할 수 없습니다.
-  - - 52.5
+  - - 38.9167
     - I’d ask policymakers,
     - 정책을 설계하는 분들께 묻고 싶습니다.
-  - - 55.4167
+  - - 40.375
     - “Once a warning goes out, who can actually respond?”
     - “경보가 울리면 실제로 누가 대응할 수 있을까요?”
   video: /assets/research-videos/drug-shortage-transparency.mp4
